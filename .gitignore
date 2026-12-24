@@ -1,0 +1,42 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+.venv/
+venv/
+env/
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Node
+node_modules/
+dist/
+web/dist/
+*.tsbuildinfo
+
+# Local data and secrets
+.env
+.env.local
+*.db
+*.sqlite
+*.sqlite3
+data/
+backend/data/
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.swp
+
+# Build / archives
+*.zip
+*.tar.gz
+coverage/
